@@ -16,7 +16,7 @@ I built this as part of my DevOps journey to practice real-time system resource 
 * **Unit Tested:** Core logic is covered by automated tests using pytest.
 
 ### How to run it:
-1. Clone the repo: git clone https://github.com/niceuslober/linux-resource-auditor.git
+1. Clone the repo: git clone https://github.com/rbleseunice/linux-resource-auditor.git
 2. Go to the folder: cd linux-resource-auditor
 3. Install dependencies: pip install psutil
 4. Run it: python3 monitor.py
